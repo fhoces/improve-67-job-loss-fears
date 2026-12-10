@@ -1,0 +1,11 @@
+Public inputs used by code/01_exposure.R (not in this repository; get them from the sources below).
+
+occ_level.csv
+  Eloundou, Manning, Mishkin and Rock (2024), "GPTs are GPTs", occupation-level exposure file, data/occ_level.csv of
+  the authors' public repository https://github.com/openai/GPTs-are-GPTs
+  sha256 of the copy used: 40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb
+
+national_M2022_dl.xlsx
+  U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2022, national, all industries
+  (file oesm22nat.zip at https://www.bls.gov/oes/tables.htm)
+  sha256 of the copy used: 19aadce804696b04d3df63215b89e112a9956c7ea3da7d5e23bd4ab1ad8d6a99
