@@ -16,3 +16,10 @@ Line numbers are lines of the text of the October 22, 2026 version. Each switch 
 - 6g ZERO (04_postings.R). Default: a cell-month with zero postings leaves the regression (log of zero). Paper: not stated; seven missing cell-months in every printed postings sample (4,354 = 89 x 49 - 7, line 351) fit this reading, not proven. Alternative: log1p (log of one plus postings for every cell-month). Also START [2021-02], END [2025-02] (line 250) and POST_FROM [2022-12] (line 355), stated in the paper.
 - 6h REG_WEIGHTS (05_did.R). Default: none. Paper: equation 1 (line 275) with occupation and month fixed effects, clustered by occupation (lines 292 to 293); regression weights not stated. Alternative: oes (OES employment of the minor group). fixest's small-sample settings (ssc) are written into did.csv.
 - 6i Software. Paper: not named. Ours: R 4.4.0, data.table 1.16.4, readxl 1.4.3, fixest 0.14.0.
+
+## Note added on 9 December 2026: what dv_rating_beta is
+A later improvement in the same project (of "Looking for the Ladder", repository improve-154-looking-for-the-ladder)
+found that `dv_rating_beta` in the Eloundou et al. file `occ_level.csv` is not the plain mean of the task ratings: at all
+923 codes it equals a mean in which core tasks count twice. This paper says only "beta-score", so the default is
+unchanged; a holder of the data who wants the equal-weight score can build it from the package's task file
+(`data/full_labelset.tsv`) as that repository's code does.
